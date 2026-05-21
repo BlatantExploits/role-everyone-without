@@ -1,0 +1,7 @@
+{
+	"TOKEN": "Bot token here ",
+	"APP_ID": "bot user id here",
+	"DEV_GUILD_ID": "can leave this blank",
+
+	"PREFIX": "="
+}
